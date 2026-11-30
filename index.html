@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Faqja ime personale</title>
+
+    <style>
+        body {
+            background-color: #e9e2f2;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .faqja {
+            background-color: white;
+            width: 500px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #70518f;
+            font-size: 28px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #444;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        a {
+            color: #70518f;
+        }
+
+        button {
+            background-color: #70518f;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #50366e;
+        }
+
+        #mesazhi {
+            display: none;
+            color: #70518f;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="faqja">
+
+        <h1>Përshëndetje! Unë jam Herona.</h1>
+
+        <p>
+            Jam nxënëse e shkollës së mesme dhe më pëlqen
+            të mësoj gjëra të reja.
+        </p>
+
+        <p>
+            Interesat e mia janë teknologjia, muzika
+            dhe kreativiteti.
+        </p>
+
+        <img src="https://i.pinimg.com/736x/fc/5a/27/fc5a276b584bf747c6fec3e6b49010b1.jpg" alt="Dy mace duke lexuar">
+
+        <p>
+            Vizito faqen time të preferuar:
+            <br><br>
+            <a href="https://www.pinterest.com" target="_blank">
+                Pinterest
+            </a>
+        </p>
+
+        <button onclick="shfaqMesazhin()">
+            Kliko këtu
+        </button>
+
+        <p id="mesazhi">
+            Urime! Ti krijove faqen tënde të parë!
+        </p>
+
+    </div>
+
+    <script>
+        function shfaqMesazhin() {
+            document.getElementById("mesazhi").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
